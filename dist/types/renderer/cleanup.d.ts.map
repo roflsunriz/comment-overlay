@@ -1,1 +1,1 @@
-{"version":3,"file":"cleanup.d.ts","sourceRoot":"","sources":["../../../src/renderer/cleanup.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,eAAe,EAAE,MAAM,6BAA6B,CAAC;AAiBnE,eAAO,MAAM,sBAAsB,GAAI,MAAM,OAAO,eAAe,KAAG,IAGrE,CAAC"}
+{"version":3,"file":"cleanup.d.ts","sources":["../../../src/renderer/cleanup.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,eAAe,EAAE,MAAM,6BAA6B,CAAC;AAiBnE,eAAO,MAAM,sBAAsB,SAAU,OAAO,eAAe,KAAG,IAGrE,CAAC"}

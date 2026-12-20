@@ -31,7 +31,7 @@ describe("generateOverlayTestCases", () => {
     const generated = await readFile(generatedFile, "utf8");
 
     expect(result.cases).toHaveLength(1);
-    expect(generated).toContain("sample: {");
+    expect(generated).toContain('"sample": {');
     expect(generated).toContain('video: "./fixtures/sample.mp4"');
   });
 
@@ -47,7 +47,7 @@ describe("generateOverlayTestCases", () => {
     const generated = await readFile(generatedFile, "utf8");
 
     expect(result.cases).toHaveLength(1);
-    expect(generated).toContain("sample: {");
+    expect(generated).toContain('"sample": {');
     expect(generated).toContain('label: "Sample Case"');
   });
 });

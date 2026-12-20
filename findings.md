@@ -1,5 +1,6 @@
 # 調査知見
 
+- 2026-12-20: TypeScript 7.1.2とBun 1.5.0へ移行し、ESLint／PrettierをBunネイティブlint／formatへ置換した。case generatorはBun formatterの出力でquoted keyになるため、生成物の構文を検査するtestへ更新した。native lint／format・型検査・45件test・build・監査が成功した。
 - `overlay-tests` の目視操作をエージェントは実行しない。静的・自動検査と、利用者が行う目視確認・未確認範囲を分ける。
 - TypeScript 7はtypescript-eslint非対応のため6系を維持する。TS6では `tsconfig.build.json` の `rootDir: src` がないとTS5011になる。
 - 公式互換規則は保存プレイヤーを外部通信なしで再生し、各軸の境界とholdoutで一般化したもの。作品・座標専用分岐を追加せず、公式自身の揺れを考慮して画素完全一致でなく同値配置classを基準にする（詳細は [research/](research/README.md)）。

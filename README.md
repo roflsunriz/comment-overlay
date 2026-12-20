@@ -179,7 +179,7 @@ const renderer = new CommentRenderer(cloneDefaultSettings(), {
 
 ## 開発に必要な環境
 
-- Bun 1.3.8 以降
+- Bun 1.5.0 以降
 
 ## 開発環境のセットアップ
 
@@ -191,7 +191,8 @@ bun install
 
 - `bun run dev`: Vite 開発サーバーを起動します。
 - `bun run build`: 出力をクリーンアップして型定義を生成した後、ライブラリをビルドします。
-- `bun run lint`: `src` ディレクトリの TypeScript ファイルを ESLint で検査します。
+- `bun run lint`: `src` ディレクトリの TypeScript ファイルをBunネイティブlintで検査します。
+- `bun run format:check`: Bunネイティブformatterによる対象ファイルの書式を確認します。
 - `bun run type-check`: `tsconfig.build.json` を用いた型チェックを実行します。
 - `bun run serve`: `overlay-tests` ディレクトリを静的サーバーで起動し、ビルド成果物を使って動作確認できます。
 - `bun run nico:trace -- ...`: CDP 接続した Chrome 上のニコニコ動画プレイヤーから Canvas 描画ログとスクリーンショットを採取します。

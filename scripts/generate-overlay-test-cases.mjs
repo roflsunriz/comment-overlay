@@ -1,7 +1,7 @@
+import { execFileSync } from "node:child_process";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { format, resolveConfig } from "prettier";
 
 const COMMENT_SUFFIX = "-comments.json";
 const PREFERRED_DEFAULT_ID = "sm6240144";
@@ -9,6 +9,13 @@ const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(scriptDirectory, "..");
 const fixtureDirectory = path.join(projectRoot, "overlay-tests", "fixtures");
 const outputFile = path.join(projectRoot, "overlay-tests", "src", "video-cases.generated.ts");
+
+const format = (source, filepath) =>
+  execFileSync(process.execPath, ["fmt", "--stdin-filepath", filepath], {
+    encoding: "utf8",
+    input: source,
+    stdio: ["pipe", "pipe", "pipe"],
+  });
 
 const readLabel = async (commentFile, fallback) => {
   const parsed = JSON.parse(await readFile(commentFile, "utf8"));
@@ -82,10 +89,9 @@ export const generateOverlayTestCases = async ({
     throw new Error("overlay-tests/fixtures にコメントJSONがありません。");
   }
 
-  const prettierOptions = (await resolveConfig(generatedFile)) ?? {};
   await writeFile(
     generatedFile,
-    await format(renderCases(cases), { ...prettierOptions, filepath: generatedFile }),
+    format(renderCases(cases), generatedFile),
     "utf8",
   );
   console.log(

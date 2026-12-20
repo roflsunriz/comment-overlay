@@ -1,1 +1,1 @@
-{"version":3,"file":"text-measure.d.ts","sourceRoot":"","sources":["../../../src/comment/text-measure.ts"],"names":[],"mappings":"AAaA,eAAO,MAAM,gBAAgB,GAAI,KAAK,wBAAwB,EAAE,MAAM,MAAM,KAAG,MAc9E,CAAC"}
+{"version":3,"file":"text-measure.d.ts","sources":["../../../src/comment/text-measure.ts"],"names":[],"mappings":"AAaA,eAAO,MAAM,gBAAgB,QAAS,wBAAwB,QAAQ,MAAM,KAAG,MAc9E,CAAC"}

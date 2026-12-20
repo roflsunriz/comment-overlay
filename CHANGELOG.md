@@ -10,6 +10,7 @@
 
 ### Changed
 
+- TypeScriptを7.1系、Bunを1.5.0へ更新し、ESLint／PrettierをBunネイティブlint／formatへ移行した。overlay test case生成もBun formatterを使うようにした。
 - リポジトリの既定ブランチ名を `master` から `main` へ変更し、CI、Issueフォーム内の文書リンク、リリース手順を新しい名前へ統一した。
 - GitHub Actions の `ubuntu-latest` 移行警告による意図しない環境変更を避けるため、CIと公開workflowの実行環境を検証済みのUbuntu 24.04へ固定した。
 - push前の更新確認で見つかった開発用ツールの互換範囲内の修正版を取り込んだ。
